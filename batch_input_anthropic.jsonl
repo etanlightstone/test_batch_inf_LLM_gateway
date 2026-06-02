@@ -1,0 +1,8 @@
+{"custom_id": "req-0001", "params": {"model": "claude-sonnet-4-5", "max_tokens": 256, "messages": [{"role": "user", "content": "In one sentence, what is JSONL?"}]}}
+{"custom_id": "req-0002", "params": {"model": "claude-sonnet-4-5", "max_tokens": 256, "messages": [{"role": "user", "content": "Name three programming languages often used for data pipelines."}]}}
+{"custom_id": "req-0003", "params": {"model": "claude-sonnet-4-5", "max_tokens": 256, "messages": [{"role": "user", "content": "What does HTTP stand for? Answer briefly."}]}}
+{"custom_id": "req-0004", "params": {"model": "claude-sonnet-4-5", "max_tokens": 256, "messages": [{"role": "user", "content": "Give a two-sentence explanation of batch processing."}]}}
+{"custom_id": "req-0005", "params": {"model": "claude-sonnet-4-5", "max_tokens": 256, "messages": [{"role": "user", "content": "List two pros and two cons of asynchronous job APIs."}]}}
+{"custom_id": "req-0006", "params": {"model": "claude-sonnet-4-5", "max_tokens": 256, "messages": [{"role": "user", "content": "What is the capital of France? One word only."}]}}
+{"custom_id": "req-0007", "params": {"model": "claude-sonnet-4-5", "max_tokens": 256, "messages": [{"role": "user", "content": "Translate 'good morning' to Spanish. Reply with the phrase only."}]}}
+{"custom_id": "req-0008", "params": {"model": "claude-sonnet-4-5", "max_tokens": 256, "messages": [{"role": "user", "content": "What year did the Apollo 11 moon landing occur? Year only."}]}}
